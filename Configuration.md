@@ -1,14 +1,17 @@
 #Configuration
+
 Meme-Bot will load the configuration from `./config.json`. 
 
 ## JSON Configuration Properties
+
 | Property           | Type            | Value                                                                                    |
 |--------------------|-----------------|------------------------------------------------------------------------------------------|
 | `token`            | `str`           | Discord user API token. E.g `9u0QWNcwqjpwq...`                                           |
 | `meme_directories` | `list` of `str` | Directories to search for memes in. E.g `/~/memes`                                       |
 | `file_types`       | `list` of `str` | File extensions to consider while searching for memes. Should not include dot. E.g `jpg` |
 
-## Default Configuration Values
+## JSON Default Configuration Values
+
 | Property           | Type            | Default Value                                                                                                                                                                        |
 |--------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `token`            | `str`           | <api token, read from stdin>                                                                                                                                                  |
