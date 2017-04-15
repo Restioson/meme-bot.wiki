@@ -32,4 +32,7 @@ def meme_matches(query, meme_file_name):
     return same / float(len(tokens_meme))```
 
 ## Reload
+
+**Usage:** `~reload`
+
 Reloads the config (*except* for the api token) and rediscovers image files in specified directories. Run this if you have downloaded a new meme and wish to make it "visible" to the selfbot.
