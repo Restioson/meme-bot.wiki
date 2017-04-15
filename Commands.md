@@ -29,7 +29,8 @@ def meme_matches(query, meme_file_name):
                 same += 1.0
 
     # Return similarity score
-    return same / float(len(tokens_meme))```
+    return same / float(len(tokens_meme))
+```
 
 ## Reload
 
