@@ -1,4 +1,3 @@
-#Commands
 This page documents available commands
 
 ## Meme
