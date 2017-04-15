@@ -1,5 +1,3 @@
-#Configuration
-
 Meme-Bot will load the configuration from `./config.json`. 
 
 ## JSON Configuration Properties
