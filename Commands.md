@@ -4,7 +4,7 @@ This page documents available commands
 
 **Usage:** `~meme <meme-keywords>`
 
-This command will search for file with the extensions specified in the config (by default `.jpg`, `.jpeg`, `.png`, `.gif`, and `.tiff` in the directories specified in the config (by default `./Memes`, `./memes`, `~/Pictures/Memes`, `~/pictures/memes`, `~/memes`, and `~/Memes`. It will then select the meme which has the highest score, calculated like this: `score = keyword_matches`, where `keyword_matches` is equal to the sum of the number of times a given keyword is in the filename
+This command will search for file with the extensions specified in the config (by default `.jpg`, `.jpeg`, `.png`, `.gif`, and `.tiff` in the directories specified in the config (by default `./Memes`, `./memes`, `~/Pictures/Memes`, `~/pictures/memes`, `~/memes`, and `~/Memes`). It will then select the meme which has the highest score, calculated like this: `score = keyword_matches`, where `keyword_matches` is equal to the sum of the number of times a given keyword is in the filename
 
 **Score calculation code (as of v1.3.1)**
 ```python
