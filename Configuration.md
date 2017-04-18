@@ -4,7 +4,7 @@ Meme-Bot will load the configuration from `./config.json`.
 
 | Property           | Type            | Value                                                                                    |
 |--------------------|-----------------|------------------------------------------------------------------------------------------|
-| `token`            | `str`           | Discord user API token. E.g `9u0QWNcwqjpwq...`                                           |
+| `token`            | `str`           | Discord user API token. E.g `9u0QWNcwqjpwq...` *(No, this is not really a token)*                                          |
 | `meme_directories` | `list` of `str` | Directories to search for memes in. E.g `/~/memes`                                       |
 | `file_types`       | `list` of `str` | File extensions to consider while searching for memes. Should not include dot. E.g `jpg` |
 
