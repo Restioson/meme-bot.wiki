@@ -14,4 +14,4 @@ Meme-Bot will load the configuration from `./config.json`.
 |--------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `token`            | `str`           | <api token, read from stdin>                                                                                                                                                  |
 | `meme_directories` | `list` of `str` | `["<installation directory>/Memes", "<installation directory>/memes", "<user home>/Pictures/Memes>", "<user home>/pictures/memes, "<user home>/memes", "<user home>/Memes")]` |
-| `file_types`       | `list` of `str` | `["jpg", "jpeg", "png", "gif", "tiff"]`  
+| `file_types`       | `list` of `str` | `["jpg", "jpeg", "png", "gif", "tiff", "bmp"]`  
