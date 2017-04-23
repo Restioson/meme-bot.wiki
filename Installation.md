@@ -1,6 +1,6 @@
 # Windows
 
-Quick guide: http://imgur.com/a/lBDeS.
+**I reccommend that you use this quick guide:** http://imgur.com/a/lBDeS.
 
 ##Install [Python](https://www.python.org/) 3.5
 
@@ -53,4 +53,3 @@ I am going to assume that you are fairly proficient in computers. I will create 
 - To add a new meme directory, type in (in discord) `~addmemefolder path/to/meme/folder`
 
 - It will auto-discover memes in subdirs of directories that you have added
-
